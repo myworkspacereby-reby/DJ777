@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>DJ 776 | Rizalde Macaldo Duarte - Digital Business Card</title>
+  
+  <!-- Primary Meta Tags -->
+  <meta name="title" content="DJ 776 | Rizalde Macaldo Duarte">
+  <meta name="description" content="Digital Business Card & Event Booking for DJ 776 (Rizalde Macaldo Duarte). High-energy EDM DJ & Producer.">
+
+  <!-- Google Fonts: Orbitron for EDM Display Typography, Rajdhani & Inter for copy -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&family=Rajdhani:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       VIBRANT PALETTE - PURE STATIC HTML & CSS DIGITAL BUSINESS CARD
+       Stage Name: 776
+       Full Name: Rizalde Macaldo Duarte
+       Accent Colors: Neon Cyan (#00e5ff) & Hot Pink (#ff007f)
+       ========================================================================== */
+
+    :root {
+      --bg-dark: #050505;
+      --card-bg: #0f0f0f;
+      --card-bg-hover: #141414;
+      --neon-cyan: #00e5ff;
+      --neon-cyan-glow: rgba(0, 229, 255, 0.45);
+      --neon-pink: #ff007f;
+      --neon-pink-glow: rgba(255, 0, 127, 0.45);
+      --text-white: #ffffff;
+      --text-muted: #a1a1aa;
+      --text-dim: #71717a;
+      --border-cyan: rgba(0, 229, 255, 0.3);
+      --border-pink: rgba(255, 0, 127, 0.2);
+      --border-glass: rgba(255, 255, 255, 0.08);
+      
+      --font-display: 'Orbitron', sans-serif;
+      --font-sub: 'Rajdhani', sans-serif;
+      --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+    }
+
+    /* CSS Reset & General Setup */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      width: 100%;
+      min-height: 100vh;
+      background-color: var(--bg-dark);
+      color: var(--text-white);
+      font-family: var(--font-body);
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    /* Ambient EDM Background Gradient Mesh */
+    body {
+      background-image: 
+        radial-gradient(circle at 10% 10%, rgba(0, 229, 255, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 90% 90%, rgba(255, 0, 127, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 50% 50%, #050505 0%, #000000 100%);
+      background-attachment: fixed;
+    }
+
+    /* Page Canvas wrapper - Mobile First Centered Viewport */
+    .app-viewport {
+      width: 100%;
+      max-width: 440px;
+      min-height: 100vh;
+      margin: 0 auto;
+      padding: 20px 16px 40px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Sound Equalizer Visualizer Bars (Static Clean) */
+    .eq-bar-container {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 5px;
+      height: 24px;
+      margin-top: 6px;
+      opacity: 0.85;
+    }
+
+    .eq-bar {
+      width: 4px;
+      background: var(--neon-cyan);
+      border-radius: 2px;
+      box-shadow: 0 0 8px var(--neon-cyan);
+    }
+
+    .eq-bar:nth-child(even) {
+      background: var(--neon-pink);
+      box-shadow: 0 0 8px var(--neon-pink);
+    }
+
+    .eq-bar:nth-child(1) { height: 12px; }
+    .eq-bar:nth-child(2) { height: 22px; }
+    .eq-bar:nth-child(3) { height: 16px; }
+    .eq-bar:nth-child(4) { height: 26px; }
+    .eq-bar:nth-child(5) { height: 14px; }
+    .eq-bar:nth-child(6) { height: 20px; }
+
+    /* Header Section */
+    .header-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-glass);
+      border-radius: 24px;
+      padding: 28px 20px 24px 20px;
+      text-align: center;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), inset 0 1px 1px rgba(255, 255, 255, 0.1);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .header-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--neon-cyan), var(--neon-pink));
+      box-shadow: 0 0 10px var(--neon-cyan), 0 0 10px var(--neon-pink);
+    }
+
+    /* Profile Container */
+    .profile-container {
+      position: relative;
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 16px auto;
+    }
+
+    .profile-ring {
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      background: conic-gradient(from 45deg, var(--neon-cyan), var(--neon-pink), var(--neon-cyan));
+      box-shadow: 0 0 20px var(--neon-cyan-glow), 0 0 20px var(--neon-pink-glow);
+    }
+
+    .profile-img-wrapper {
+      position: absolute;
+      inset: 2px;
+      border-radius: 50%;
+      overflow: hidden;
+      background-color: #0c0c14;
+      border: 3px solid var(--bg-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Stage Name & Subheadings */
+    .stage-name {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: 2px;
+      color: #ffffff;
+      text-transform: uppercase;
+      text-shadow: 
+        0 0 8px rgba(255, 255, 255, 0.9),
+        0 0 16px var(--neon-cyan),
+        0 0 32px var(--neon-cyan),
+        0 0 48px var(--neon-pink);
+      margin-bottom: 4px;
+    }
+
+    .real-name {
+      font-family: var(--font-sub);
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #e2e8f0;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .tagline-badge {
+      display: inline-block;
+      font-family: var(--font-display);
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: var(--neon-cyan);
+      background: rgba(0, 229, 255, 0.08);
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      padding: 5px 12px;
+      border-radius: 20px;
+      text-shadow: 0 0 6px var(--neon-cyan-glow);
+      margin-bottom: 12px;
+    }
+
+    .genre-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    .genre-tag {
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: var(--text-muted);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 3px 8px;
+      border-radius: 6px;
+      text-transform: uppercase;
+    }
+
+    .section-label {
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 4px 0 -8px 0;
+    }
+
+    .section-label::before,
+    .section-label::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: rgba(255, 255, 255, 0.1);
+    }
+
+    /* Contact Phone Cards */
+    .contacts-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .contact-card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 16px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      color: var(--text-white);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .contact-card.cyan-theme {
+      border: 1px solid var(--border-cyan);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), inset 0 0 15px rgba(0, 229, 255, 0.05);
+    }
+
+    .contact-card.cyan-theme:hover,
+    .contact-card.cyan-theme:active {
+      background: var(--card-bg-hover);
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 20px var(--neon-cyan-glow), inset 0 0 20px rgba(0, 229, 255, 0.15);
+      transform: translateY(-2px);
+    }
+
+    .contact-card.pink-theme {
+      border: 1px solid var(--border-pink);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4), inset 0 0 15px rgba(255, 0, 127, 0.05);
+    }
+
+    .contact-card.pink-theme:hover,
+    .contact-card.pink-theme:active {
+      background: var(--card-bg-hover);
+      border-color: var(--neon-pink);
+      box-shadow: 0 0 20px var(--neon-pink-glow), inset 0 0 20px rgba(255, 0, 127, 0.15);
+      transform: translateY(-2px);
+    }
+
+    .contact-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .contact-icon-box {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .cyan-theme .contact-icon-box {
+      background: rgba(0, 229, 255, 0.12);
+      border: 1px solid rgba(0, 229, 255, 0.3);
+      color: var(--neon-cyan);
+      box-shadow: 0 0 10px rgba(0, 229, 255, 0.2);
+    }
+
+    .pink-theme .contact-icon-box {
+      background: rgba(255, 0, 127, 0.12);
+      border: 1px solid rgba(255, 0, 127, 0.3);
+      color: var(--neon-pink);
+      box-shadow: 0 0 10px rgba(255, 0, 127, 0.2);
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-type {
+      font-family: var(--font-display);
+      font-size: 0.62rem;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .cyan-theme .contact-type { color: var(--neon-cyan); }
+    .pink-theme .contact-type { color: var(--neon-pink); }
+
+    .contact-number {
+      font-family: var(--font-sub);
+      font-size: 1.22rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: #ffffff;
+    }
+
+    .contact-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .action-badge {
+      font-family: var(--font-display);
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 8px 12px;
+      border-radius: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .cyan-theme .action-badge {
+      background: var(--neon-cyan);
+      color: #000;
+      box-shadow: 0 0 10px var(--neon-cyan-glow);
+    }
+
+    .pink-theme .action-badge {
+      background: var(--neon-pink);
+      color: #fff;
+      box-shadow: 0 0 10px var(--neon-pink-glow);
+    }
+
+    .copy-btn-icon {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: var(--text-muted);
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .copy-btn-icon:hover {
+      background: rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+
+    /* Booking Card */
+    .booking-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border-glass);
+      border-radius: 22px;
+      padding: 22px 20px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      position: relative;
+    }
+
+    .booking-header {
+      margin-bottom: 18px;
+      text-align: center;
+    }
+
+    .booking-title {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      color: #ffffff;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .booking-subtitle {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .form-label {
+      font-family: var(--font-display);
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      color: var(--neon-cyan);
+      text-transform: uppercase;
+    }
+
+    .form-input,
+    .form-textarea {
+      width: 100%;
+      background: rgba(10, 10, 18, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 12px;
+      padding: 12px 14px;
+      color: #ffffff;
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      outline: none;
+      transition: all 0.25s ease;
+    }
+
+    .form-input::placeholder,
+    .form-textarea::placeholder {
+      color: #475569;
+    }
+
+    .form-input:focus,
+    .form-textarea:focus {
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 12px var(--neon-cyan-glow);
+      background: rgba(12, 12, 22, 0.95);
+    }
+
+    .form-textarea {
+      resize: none;
+      min-height: 80px;
+    }
+
+    input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(0.8) sepia(100%) saturate(10000%) hue-rotate(150deg);
+      cursor: pointer;
+    }
+
+    .send-inquiry-btn {
+      width: 100%;
+      margin-top: 6px;
+      padding: 15px 20px;
+      border: none;
+      border-radius: 14px;
+      background: linear-gradient(135deg, var(--neon-cyan) 0%, var(--neon-pink) 100%);
+      color: #000000;
+      font-family: var(--font-display);
+      font-size: 0.95rem;
+      font-weight: 900;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 0 20px var(--neon-cyan-glow), 0 0 25px var(--neon-pink-glow);
+      transition: all 0.25s ease;
+    }
+
+    .send-inquiry-btn:hover,
+    .send-inquiry-btn:active {
+      transform: translateY(-2px) scale(1.01);
+      box-shadow: 0 0 30px var(--neon-cyan), 0 0 35px var(--neon-pink);
+    }
+
+    .quick-actions-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .action-tile-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border-glass);
+      border-radius: 14px;
+      padding: 12px;
+      color: #e2e8f0;
+      font-family: var(--font-display);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      backdrop-filter: blur(10px);
+    }
+
+    .action-tile-btn:hover {
+      background: rgba(255, 255, 255, 0.1);
+      border-color: var(--neon-cyan);
+      color: #fff;
+    }
+
+    .footer-credits {
+      text-align: center;
+      font-size: 0.7rem;
+      color: var(--text-dim);
+      padding: 10px 0 20px 0;
+      letter-spacing: 1px;
+    }
+
+    .toast-message {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: #0f172a;
+      border: 1px solid var(--neon-cyan);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      padding: 12px 20px;
+      border-radius: 30px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 15px var(--neon-cyan-glow);
+      z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      opacity: 0;
+      transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      pointer-events: none;
+    }
+
+    .toast-message.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .icon {
+      width: 18px;
+      height: 18px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast Notification Bar -->
+  <div id="toast" class="toast-message">
+    <svg class="icon" viewBox="0 0 24 24" style="color: var(--neon-cyan);"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+    <span id="toast-text">Action completed successfully!</span>
+  </div>
+
+  <div id="root">
+    <!-- Clean Static HTML Fallback & Main Layout -->
+    <main class="app-viewport">
+      
+      <!-- Top Sound Equalizer Visualizer -->
+      <div class="eq-bar-container" title="High-Energy EDM Sound Engine">
+        <div class="eq-bar"></div>
+        <div class="eq-bar"></div>
+        <div class="eq-bar"></div>
+        <div class="eq-bar"></div>
+        <div class="eq-bar"></div>
+        <div class="eq-bar"></div>
+      </div>
+
+      <!-- 1. HEADER SECTION -->
+      <header class="header-card">
+        <div class="profile-container">
+          <div class="profile-ring"></div>
+          <div class="profile-img-wrapper">
+            <img 
+              src="dj_776_profile.jpg" 
+              alt="DJ 776 - Rizalde Macaldo Duarte" 
+              class="profile-img"
+              onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><rect width=\'100\' height=\'100\' fill=\'%230c0c16\'/><circle cx=\'50\' cy=\'40\' r=\'20\' fill=\'%2300e5ff\' opacity=\'0.8\'/><path d=\'M20 85 C20 65, 80 65, 80 85\' fill=\'%23ff007f\' opacity=\'0.8\'/></svg>'"
+            />
+          </div>
+        </div>
+
+        <h1 class="stage-name">776</h1>
+        <h2 class="real-name">Rizalde Macaldo Duarte</h2>
+
+        <div class="tagline-badge">DJ SINCE 2014 &bull; PRODUCER SINCE 2017</div>
+
+        <div class="genre-strip">
+          <span class="genre-tag">EDM</span>
+          <span class="genre-tag">CLUB HOUSE</span>
+          <span class="genre-tag">FESTIVAL</span>
+          <span class="genre-tag">REMIX</span>
+        </div>
+      </header>
+
+      <!-- 2. DIRECT CONTACT CARDS -->
+      <div class="section-label">Direct Contact</div>
+
+      <section class="contacts-stack">
+        <!-- Primary Phone -->
+        <a href="tel:09948868746" class="contact-card cyan-theme" onclick="window.location.href='tel:09948868746';">
+          <div class="contact-left">
+            <div class="contact-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-type">PRIMARY PHONE</span>
+              <span class="contact-number">0994 886 8746</span>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <span class="action-badge">CALL</span>
+            <button type="button" class="copy-btn-icon" onclick="event.preventDefault(); event.stopPropagation(); copyToClipboard('09948868746', '0994 886 8746')" title="Copy Number">
+              <svg class="icon" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+        </a>
+
+        <!-- Secondary Phone -->
+        <a href="tel:09300572552" class="contact-card pink-theme" onclick="window.location.href='tel:09300572552';">
+          <div class="contact-left">
+            <div class="contact-icon-box">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-type">SECONDARY PHONE</span>
+              <span class="contact-number">0930 057 2552</span>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <span class="action-badge">CALL</span>
+            <button type="button" class="copy-btn-icon" onclick="event.preventDefault(); event.stopPropagation(); copyToClipboard('09300572552', '0930 057 2552')" title="Copy Number">
+              <svg class="icon" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+            </button>
+          </div>
+        </a>
+      </section>
+
+      <!-- 3. QUICK BOOKING FORM -->
+      <div class="section-label">Quick Booking</div>
+
+      <section class="booking-card">
+        <div class="booking-header">
+          <h3 class="booking-title">Book DJ 776</h3>
+          <p class="booking-subtitle">Sends directly to rizaldeduarte7@gmail.com</p>
+        </div>
+
+        <form id="booking-form" name="booking" data-netlify="true" onsubmit="handleFormSubmit(event)">
+          <input type="hidden" name="form-name" value="booking" />
+
+          <div class="form-group">
+            <label for="name" class="form-label">Organizer / Full Name</label>
+            <input type="text" id="name" name="name" class="form-input" placeholder="Your Name or Event Organizer" required>
+          </div>
+
+          <div class="form-group">
+            <label for="event-date" class="form-label">Event Date</label>
+            <input type="date" id="event-date" name="event-date" class="form-input" required>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">Event Details &amp; Location</label>
+            <textarea id="message" name="message" class="form-textarea" placeholder="Tell us about the venue, time, and music vibe required..." required></textarea>
+          </div>
+
+          <button type="submit" id="submit-btn" class="send-inquiry-btn">
+            <span>SEND INQUIRY</span>
+            <svg class="icon" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+          </button>
+        </form>
+      </section>
+
+      <!-- 4. UTILITIES & FOOTER -->
+      <section class="quick-actions-bar">
+        <button type="button" class="action-tile-btn" onclick="downloadVCard()">
+          <svg class="icon" viewBox="0 0 24 24" style="color: var(--neon-cyan);"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+          <span>Save Contact</span>
+        </button>
+
+        <button type="button" class="action-tile-btn" onclick="shareCard()">
+          <svg class="icon" viewBox="0 0 24 24" style="color: var(--neon-cyan);"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+          <span>Share Card</span>
+        </button>
+      </section>
+
+      <footer class="footer-credits">
+        <p>&copy; DJ 776 &bull; Rizalde Macaldo Duarte</p>
+        <p style="margin-top: 2px; color: #475569; font-size: 0.65rem;">rizaldeduarte7@gmail.com</p>
+      </footer>
+
+    </main>
+  </div>
+
+  <script type="module" src="/src/main.tsx"></script>
+
+  <!-- Vanilla JavaScript Logic for direct static compatibility -->
+  <script>
+    function copyToClipboard(textToCopy, label) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(textToCopy);
+      } else {
+        const textArea = document.createElement("textarea");
+        textArea.value = textToCopy;
+        document.body.appendChild(textArea);
+        textArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textArea);
+      }
+      showToast('Copied ' + label + ' to clipboard!');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      const toastText = document.getElementById('toast-text');
+      if (toast && toastText) {
+        toastText.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 3200);
+      }
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const form = document.getElementById('booking-form');
+      const name = document.getElementById('name').value;
+      const date = document.getElementById('event-date').value;
+      const message = document.getElementById('message').value;
+      const submitBtn = document.getElementById('submit-btn');
+
+      submitBtn.disabled = true;
+      submitBtn.style.opacity = '0.7';
+      submitBtn.innerHTML = '<span>SENDING...</span>';
+
+      const formData = new FormData(form);
+      formData.append('form-name', 'booking');
+
+      fetch('/', {
+        method: 'POST',
+        headers: { "Content-Type": "application/x-www-form-urlencoded" },
+        body: new URLSearchParams(formData).toString()
+      }).catch(err => console.log('Netlify form local queue', err));
+
+      const mailSubject = encodeURIComponent(`DJ 776 Gig Inquiry - ${name} (${date})`);
+      const mailBody = encodeURIComponent(
+`Hi DJ 776 (Rizalde),
+
+I would like to book you for an event!
+
+• Organizer/Name: ${name}
+• Event Date: ${date}
+• Event Details & Location:
+${message}
+
+Sent from DJ 776 Digital Business Card`
+      );
+
+      const mailtoUrl = `mailto:rizaldeduarte7@gmail.com?subject=${mailSubject}&body=${mailBody}`;
+
+      setTimeout(() => {
+        window.location.href = mailtoUrl;
+        submitBtn.style.opacity = '1';
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>INQUIRY SENT!</span><svg class="icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+
+        showToast('Opening email client to send directly to rizaldeduarte7@gmail.com!');
+
+        setTimeout(() => {
+          form.reset();
+          submitBtn.innerHTML = '<span>SEND INQUIRY</span><svg class="icon" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>';
+        }, 3000);
+      }, 800);
+    }
+
+    function downloadVCard() {
+      const vcardData = `BEGIN:VCARD
+VERSION:3.0
+FN:Rizalde Macaldo Duarte (DJ 776)
+N:Duarte;Rizalde;Macaldo;;
+NICKNAME:DJ 776
+TEL;TYPE=CELL,VOICE:09948868746
+TEL;TYPE=CELL,VOICE:09300572552
+EMAIL;TYPE=INTERNET:rizaldeduarte7@gmail.com
+TITLE:DJ & Producer
+NOTE:High-Energy EDM DJ & Producer Since 2014
+END:VCARD`;
+
+      const blob = new Blob([vcardData], { type: 'text/vcard;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', 'DJ_776_Rizalde_Macaldo_Duarte.vcf');
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      showToast('vCard contact file downloaded!');
+    }
+
+    function shareCard() {
+      const cardText = `🎧 DJ 776 (Rizalde Macaldo Duarte)
+🔥 EDM DJ & Producer Since 2014
+📞 Phones: 0994 886 8746 / 0930 057 2552
+✉️ Email: rizaldeduarte7@gmail.com
+🌐 Digital Business Card: ${window.location.href}`;
+
+      if (navigator.share) {
+        navigator.share({
+          title: 'DJ 776 | Rizalde Macaldo Duarte',
+          text: cardText,
+          url: window.location.href,
+        }).catch(() => {
+          copyToClipboard(cardText, 'Business Card details');
+        });
+      } else {
+        copyToClipboard(cardText, 'Business Card details');
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.getElementById('event-date');
+      if (dateInput) {
+        const today = new Date().toISOString().split('T')[0];
+        dateInput.setAttribute('min', today);
+      }
+    });
+  </script>
+</body>
+</html>

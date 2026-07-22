@@ -1,0 +1,6 @@
+{
+  "name": "DJ 776 Digital Business Card",
+  "description": "Mobile-first high-energy EDM digital business card for DJ 776 (Rizalde Macaldo Duarte)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
